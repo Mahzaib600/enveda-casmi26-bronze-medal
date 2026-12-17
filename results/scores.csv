@@ -1,0 +1,4 @@
+submission,public_lb,private_lb,rank,medal,notes
+Top Public Baseline (Iter17),0.532,0.370,>750,None,Overfit to public split
+Selected Winning Run (Version 6),0.523,0.374,712 / 7275,Bronze (+1161 places),5 orthogonal custom models + Rank-1 guard
+Unselected Ablation (Version 7),0.517,0.379,Unselected,-,Unanimous multi-model Rank-1 consensus
